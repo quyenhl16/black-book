@@ -16,6 +16,7 @@ var (
 // Node represents a candidate target for rendezvous hashing.
 type Node struct {
 	ID     string
+	Data   any
 	Weight float64
 }
 
